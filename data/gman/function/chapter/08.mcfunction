@@ -7,4 +7,4 @@ tellraw @s [{"text":"G-MAN: ","color":"gold","bold":true},{"text":"Я прошё
 tellraw @s {"text":"ФИНАЛ: активируй маяк на площади, затем /trigger gman_next.","color":"yellow"}
 
 # Финальный противник
-summon minecraft:ravager 0 80 -98 {CustomName:'{"text":"Последний титан","color":"gold","bold":true}',Tags:["gman_final_titan"],PersistenceRequired:1b}
+execute unless entity @e[tag=gman_final_titan] run summon minecraft:ravager 0 80 -98 {CustomName:'{"text":"Последний титан","color":"gold","bold":true}',Tags:["gman_final_titan"],PersistenceRequired:1b}
