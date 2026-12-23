@@ -5,3 +5,7 @@ title @s subtitle {"text":"Двойная угроза · День 62–77","col
 tellraw @s [{"text":"ДИСПЕТЧЕР: ","color":"aqua","bold":true},{"text":"Две силы идут к городу. Укрепи оборону, иначе они встретятся у реактора.","color":"white"}]
 tellraw @s {"text":"ПОБОЧНОЕ: подготовь материалы для баррикад. /trigger gman_sidego","color":"aqua"}
 function gman:build/fortress
+
+# Два противника у укреплений
+summon minecraft:ravager 154 79 -20 {CustomName:'{"text":"Синий титан","color":"aqua","bold":true}',Tags:["gman_blue_titan"],PersistenceRequired:1b}
+summon minecraft:ravager 166 79 -20 {CustomName:'{"text":"Фиолетовый титан","color":"light_purple","bold":true}',Tags:["gman_purple_titan"],PersistenceRequired:1b}
