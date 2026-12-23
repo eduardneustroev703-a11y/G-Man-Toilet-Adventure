@@ -6,4 +6,4 @@ tellraw @s [{"text":"РАЗВЕДЧИК: ","color":"aqua","bold":true},{"text":"
 function gman:build/red_zone
 
 # Постановочный противник главы: красный титан
-summon minecraft:ravager 48 71 0 {CustomName:'{"text":"Красный титан","color":"red","bold":true}',Tags:["gman_red_titan"],PersistenceRequired:1b}
+execute unless entity @e[tag=gman_red_titan] run summon minecraft:ravager 48 71 0 {CustomName:'{"text":"Красный титан","color":"red","bold":true}',Tags:["gman_red_titan"],PersistenceRequired:1b}
