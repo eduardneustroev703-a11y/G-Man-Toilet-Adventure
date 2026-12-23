@@ -7,5 +7,5 @@ tellraw @s {"text":"ПОБОЧНОЕ: подготовь материалы дл
 function gman:build/fortress
 
 # Два противника у укреплений
-summon minecraft:ravager 154 79 -20 {CustomName:'{"text":"Синий титан","color":"aqua","bold":true}',Tags:["gman_blue_titan"],PersistenceRequired:1b}
-summon minecraft:ravager 166 79 -20 {CustomName:'{"text":"Фиолетовый титан","color":"light_purple","bold":true}',Tags:["gman_purple_titan"],PersistenceRequired:1b}
+execute unless entity @e[tag=gman_blue_titan] run summon minecraft:ravager 154 79 -20 {CustomName:'{"text":"Синий титан","color":"aqua","bold":true}',Tags:["gman_blue_titan"],PersistenceRequired:1b}
+execute unless entity @e[tag=gman_purple_titan] run summon minecraft:ravager 166 79 -20 {CustomName:'{"text":"Фиолетовый титан","color":"light_purple","bold":true}',Tags:["gman_purple_titan"],PersistenceRequired:1b}
